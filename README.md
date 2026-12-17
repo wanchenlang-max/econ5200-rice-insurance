@@ -8,7 +8,7 @@ The unlisted video link will be added after upload.
 
 ## Streamlit dashboard
 
-Local launch instructions are below.
+[Open the enrollment planner](https://econ5200-rice-insurance.streamlit.app/)
 
 Change reach, the retained share of the historical effect, the minimum target, or the estimation method. The expected increment and both confidence limits scale with reach and retention. Changing the target alone changes the decision criterion.
 
