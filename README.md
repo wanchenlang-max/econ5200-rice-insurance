@@ -4,7 +4,7 @@ A consulting project for a county rice insurance team in Jiangxi, China. The que
 
 ## Video Presentation
 
-The unlisted video link will be added after upload.
+[Watch the five-minute recommendation brief](https://youtu.be/X_dxKlEo4Qk) · 4 min 59 sec · Synthetic English narration with on-screen captions.
 
 ## Streamlit dashboard
 
